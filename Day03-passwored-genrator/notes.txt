@@ -1,0 +1,7 @@
+html
+simple components 
+(no big lesson just some hard in sort)
+CSS
+easy to do ,but when i came to the slider of the length of the pass i was in a trouble because the style look diff in diff apps and looks more beautiful in the chrome so i had tried to remove the style from it and make by myself but it is more difficult than it is look so i tried but in the end i want to focus in JS now not CSS so i just skip it
+JS
+the hero of the prog i just create a list contain the all num and letters and the symbols  and create a function that generate the pass it star with chick which button is checked and not but there is idea in the duplicate so i make for it a special part in the generator the generating the pass work by take a random num and hit it in the pass length that i got from the slider and use the floor that take min num and check the duplicate and go the is the important part the power of the pass it the first time i use it the idea is make a diff CSS for diff idea and each one of it has a diff style and use the JS to change the id and like this you change the stylenot a great idea but new and the soppy function at the last add the dom

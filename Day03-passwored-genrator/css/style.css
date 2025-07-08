@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #0ca840;
+  font-family: "poppins", sans-serif;
+  color: #000000;
+}
+.container {
+  width: 400px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+}
+.head {
+  text-align: center;
+  padding: 5px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  position: relative;
+}
+.head::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 27.5%;
+  width: 45%;
+  height: 3px;
+  background-color: #0ca840;
+}
+.container .warpaper {
+  padding: 10px 0;
+}
+.container .warpaper .output-box {
+  width: 100%;
+  height: 45px;
+  margin-bottom: 15px;
+  position: relative;
+}
+.container .warpaper .output-box input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+  font-size: 1.2rem;
+  border-radius: 10px;
+  border: 1px solid #707070;
+}
+.container .warpaper .output-box .fa-copy {
+  position: absolute;
+  right: 0px;
+  top: 13px;
+  height: 30px;
+  width: 20px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.container .warpaper .pass-length {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.container .warpaper .details {
+  justify-content: space-between;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  display: flex;
+}
+.container .warpaper .pass-length input {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.container .warpaper .pass-setting {
+  display: flex;
+  flex-direction: column;
+}
+.container .warpaper .pass-setting .title {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+.container .warpaper .pass-setting .options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  text-decoration: none;
+  gap: 10px;
+}
+.container .warpaper .pass-setting .options .option {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+.container .warpaper .pass-setting .options .option input {
+  width: 15px;
+}
+.container .warpaper .pass-setting .options .option label {
+  color: #707070;
+}
+.container .warpaper .generate-pass {
+  margin-top: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  height: 70px;
+  width: 100%;
+  background-color: #0ca840;
+  color: white;
+}
+.pass-indicator {
+  width: 100%;
+  height: 4px;
+  position: relative;
+  margin-top: 0.75rem;
+  border-radius: 25px;
+}
+
+.pass-indicator::before {
+  position: absolute;
+  content: "";
+  height: 100%;
+  width: 50%;
+  border-radius: inherit;
+  transition: width 0.3s ease;
+}
+
+/* ألوان وقوة مختلفة حسب الـ id */
+.pass-indicator#weak::before {
+  width: 20%;
+  background: #e64a4a;
+}
+
+.pass-indicator#medium::before {
+  width: 50%;
+  background: #f1c80b;
+}
+
+.pass-indicator#strong::before {
+  width: 100%;
+  background: #43a047;
+}

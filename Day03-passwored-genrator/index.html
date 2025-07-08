@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--normlze-->
+    <link rel="stylesheet" href="css/normlize.css" />
+    <!-- font awsome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- main css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>pass-generator</title>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="head">pass generator</h2>
+      <div class="warpaper">
+        <div class="output-box">
+          <input type="text" disabled />
+          <span class="fa-solid fa-copy"></span>
+        </div>
+        <div class="pass-indicator"></div>
+        <div class="pass-length">
+          <div class="details">
+            <label class="title">password length</label>
+            <span>15</span>
+          </div>
+          <input type="range" min="1" max="30" value="15" step="1" />
+        </div>
+        <div class="pass-setting">
+          <label class="title">pass setting</label>
+          <ul class="options">
+            <li class="option">
+              <input type="checkbox" id="lowercase" checked />
+              <label for="lowercase">lowercase(a-z)</label>
+            </li>
+            <li class="option">
+              <input type="checkbox" id="uppercase" checked />
+              <label for="uppercase">uppercase(A-Z)</label>
+            </li>
+            <li class="option">
+              <input type="checkbox" id="numbers" />
+              <label for="numbers">Numbers(0-9)</label>
+            </li>
+            <li class="option">
+              <input type="checkbox" id="symbols" />
+              <label for="symbols">symbols(!@#$%^&*)</label>
+            </li>
+            <li class="option">
+              <input type="checkbox" id="excludeDuplicates" />
+              <label for="excludeDuplicates">exclude duplicates</label>
+            </li>
+            <li class="option">
+              <input type="checkbox" id="spaces" />
+              <label for="spaces">include spaces</label>
+            </li>
+          </ul>
+        </div>
+        <button class="generate-pass">GENERATE PASSWORD</button>
+      </div>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>

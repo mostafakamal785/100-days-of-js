@@ -1,0 +1,142 @@
+/* set variables */
+:root {
+}
+/* global rules */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+body {
+  font-family: "Work Sans", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+/*small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+}
+/* medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
+/* end global rules */
+body {
+  background-color: color-mix(
+    in srgb,
+    rgb(28, 28, 198) 50%,
+    rgb(0, 255, 213) 50%
+  );
+}
+.container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  width: 80vmin;
+}
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+}
+button {
+  background-color: #fff;
+  border-radius: 5px;
+  padding: 5px 10px;
+  color: #000;
+  outline: none;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+#createLink {
+  border: none;
+}
+.adv-option-button {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 5px 10px;
+  color: #000;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.input-wrapper label {
+  font-size: 14px;
+}
+.advance-option {
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  background-color: #fff;
+  color: #333;
+  outline: none;
+}
+
+input[type="color"] {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-color: transparent;
+  width: 50px;
+  height: 35px;
+  border: none;
+  padding: 5px;
+  cursor: pointer;
+}
+input[type="color"]::-webkit-color-swatch {
+  border-radius: 15px;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #000;
+}
+input[type="color"]::-moz-color-swatch {
+  border-radius: 15px;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #000;
+}
+#textinput {
+  margin: 10px 0;
+  border: 1px solid #000;
+  border-radius: 5px;
+  padding: 10px;
+  width: 100%;
+  height: 400px;
+  overflow-y: auto;
+}
+.active {
+  background-color: #000;
+  color: #fff;
+}
