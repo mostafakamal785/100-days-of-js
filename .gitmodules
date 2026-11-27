@@ -1,0 +1,3 @@
+[submodule "Day01-PixelArt"]
+	path = Day01-PixelArt
+	url = https://github.com/mostafakamal785/pixel-art-.git
